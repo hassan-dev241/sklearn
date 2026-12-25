@@ -1,3 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+myvenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Second model copy written by the notebook (random_forest_v1.pkl is the one kept)
+*.joblib
+
+# Secrets
+.env
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
 # Claude Code local files
 CLAUDE.md
 .claude/
